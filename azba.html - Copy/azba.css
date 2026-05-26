@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 200, 227);
+}
+
+section{
+    width: 100%;
+    height: 100vh;
+    background-image: url("rikonavt-oEWdQsbRVZk-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: rgba(0,0,0,0.4);
+}
+
+nav h2{
+    color: white;
+    font-size: 30px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+    font-weight: bold; 
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+}
+
+main div{
+    background-color: rgba(255,255,255,0.2);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+}
+
+h1{
+    color: rgb(255, 0, 0);
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+p{
+    color: white;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+hr {
+    width: 250px;
+    margin: auto;
+    margin-bottom: 30px;
+    border: 2px solid rgb(0, 0, 0);
+} 
+ 
+.sec{
+    margin: 20px auto;
+    border: 2px solid blue;
+    width: 80%;
+}
+
+.sec1{
+    
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding: 40px;
+}
+
+.sec2{
+    width: 60%;
+    text-align: center;
+}
+
+.title{
+    margin-bottom: 20px;
+    color: darkred;
+}
+
+.text{
+    color: darkred;
+    font-size: 18px;
+    line-height: 30px;
+} 
+.sec3
+{
+    width: 79px;
+    height: 29px;
+    background-color: #ffffff;
+    color: rgb(0 0 0);
+    display: inline;
+    margin-right: 46px;
+    border: outset;
+}
+.sec4
+{
+    width: 79px;
+    height: 29px;
+    background-color: #ffffff;
+    color: rgb(255 0 0);
+    display: inline;
+    padding: 0%;
+    border: outset;
+}
